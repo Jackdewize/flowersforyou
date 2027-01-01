@@ -1,211 +1,233 @@
 
-/* =========================================
-   TULIP FLOWER DESIGN
-   Overrides for the original flower petals
-========================================= */
+/* ==========================================
+   REALISTIC PINK TULIPS
+   New flower-head design
+========================================== */
 
-/* Tulip petal base */
-.flower__leaf {
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    width: 9vmin;
-    height: 12vmin;
+/* Remove the old open-flower center */
+.flower__pink-circle {
+    display: none !important;
+}
 
-    border-radius: 50% 50% 12% 12% / 75% 75% 20% 20%;
-
-    background: linear-gradient(
-        110deg,
-        #ffb5e2 0%,
-        #f47bc8 45%,
-        #c94aab 100%
-    );
-
-    box-shadow:
-        inset 1vmin 0 2vmin rgba(255,255,255,0.3),
-        inset -1vmin 0 2vmin rgba(120,20,100,0.2),
-        0 0 1.5vmin rgba(255,120,220,0.3);
-
-    opacity: 1;
+/* Flower head positioning */
+.flower__leafs {
+    position: relative !important;
+    width: 10vmin;
+    height: 13vmin;
     transform-origin: bottom center;
 }
 
-/* Left petal */
-.flower__leaf--1 {
-    width: 8vmin;
-    height: 11vmin;
-    z-index: 2;
+/* Shared petal appearance */
+.flower__leaf {
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 50% !important;
 
-    transform: translateX(-80%) rotate(-22deg);
-
-    clip-path: polygon(
-        50% 0%, 65% 8%, 80% 2%,
-        100% 22%, 92% 100%,
-        5% 100%, 0% 25%, 25% 8%
-    );
-}
-
-/* Center petal */
-.flower__leaf--2 {
-    width: 9vmin;
-    height: 13vmin;
-    z-index: 4;
-
-    transform: translateX(-50%);
-
-    background: linear-gradient(
-        90deg,
-        #e875c5,
-        #ffb6e7 50%,
-        #dc65b8
-    );
-
-    clip-path: polygon(
-        50% 0%,
-        65% 9%,
-        80% 2%,
-        100% 20%,
-        90% 100%,
-        10% 100%,
-        0% 20%,
-        20% 2%,
-        35% 9%
-    );
-}
-
-/* Right petal */
-.flower__leaf--3 {
-    width: 8vmin;
-    height: 11vmin;
-    z-index: 3;
-
-    transform: translateX(-20%) rotate(22deg);
+    opacity: 1 !important;
+    border: none !important;
+    transform-origin: bottom center !important;
 
     background: linear-gradient(
         100deg,
-        #c94aab,
-        #f58bd4,
-        #ffb6e7
-    );
+        #c94c9e 0%,
+        #ed82c5 35%,
+        #ffb9e4 70%,
+        #e66cbb 100%
+    ) !important;
+
+    box-shadow:
+        inset 1vmin 0 1.5vmin rgba(255,255,255,.25),
+        inset -1vmin 0 1.5vmin rgba(100,0,70,.15),
+        0 0 1vmin rgba(255,120,210,.2);
+}
+
+/* LEFT BACK PETAL */
+.flower__leaf--1 {
+    width: 7vmin !important;
+    height: 11vmin !important;
+    z-index: 2 !important;
+
+    transform: translateX(-83%) rotate(-13deg) !important;
+
+    border-radius: 65% 35% 15% 20% !important;
 
     clip-path: polygon(
-        50% 0%, 65% 8%, 80% 2%,
-        100% 22%, 95% 100%,
-        0% 100%, 8% 22%, 25% 8%
+        48% 0%,
+        70% 5%,
+        92% 20%,
+        100% 48%,
+        91% 100%,
+        5% 100%,
+        0% 40%,
+        18% 14%
     );
 }
 
-/* Front lower petal */
+/* CENTER BACK PETAL */
+.flower__leaf--2 {
+    width: 8vmin !important;
+    height: 13vmin !important;
+    z-index: 1 !important;
+
+    transform: translateX(-50%) !important;
+
+    border-radius: 50% 50% 15% 15% !important;
+
+    background: linear-gradient(
+        90deg,
+        #d85bad,
+        #ffb8e6 50%,
+        #e875c0
+    ) !important;
+
+    clip-path: polygon(
+        50% 0%,
+        68% 5%,
+        85% 15%,
+        100% 35%,
+        92% 100%,
+        8% 100%,
+        0% 35%,
+        15% 15%,
+        32% 5%
+    );
+}
+
+/* RIGHT BACK PETAL */
+.flower__leaf--3 {
+    width: 7vmin !important;
+    height: 11vmin !important;
+    z-index: 3 !important;
+
+    transform: translateX(-17%) rotate(13deg) !important;
+
+    border-radius: 35% 65% 20% 15% !important;
+
+    background: linear-gradient(
+        90deg,
+        #dc65b3,
+        #ffa9df 65%,
+        #e66cbb
+    ) !important;
+
+    clip-path: polygon(
+        52% 0%,
+        82% 14%,
+        100% 40%,
+        95% 100%,
+        8% 100%,
+        0% 48%,
+        8% 20%,
+        30% 5%
+    );
+}
+
+/* FRONT CUP-SHAPED PETAL */
 .flower__leaf--4 {
-    width: 7vmin;
-    height: 8vmin;
-    z-index: 5;
+    width: 8.5vmin !important;
+    height: 7vmin !important;
 
-    bottom: -0.5vmin;
-    left: 50%;
+    bottom: -0.2vmin !important;
+    left: 50% !important;
 
-    transform: translateX(-50%);
+    z-index: 5 !important;
 
-    border-radius: 50% 50% 25% 25%;
+    border-radius: 0 0 45% 45% !important;
+
+    transform: translateX(-50%) !important;
 
     background: linear-gradient(
         to bottom,
-        #ff9cdb,
-        #d84eae
-    );
+        #ffb3e2 0%,
+        #f48bcf 50%,
+        #c94b9e 100%
+    ) !important;
 
     clip-path: polygon(
-        50% 0%, 100% 25%,
-        90% 100%, 10% 100%, 0% 25%
+        0% 12%,
+        22% 24%,
+        50% 8%,
+        78% 24%,
+        100% 12%,
+        92% 70%,
+        75% 100%,
+        25% 100%,
+        8% 70%
     );
 }
 
-/* Remove original yellow and pink flower center */
-.flower__pink-circle {
-    display: none;
-}
-
-/* Keep a soft pink glow around tulip blooms */
+/* Soft glow behind each tulip */
 .flower__leafs::after {
-    background: #ff73d1;
-    filter: blur(8vmin);
-    opacity: 0.55;
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 12vmin;
+    height: 12vmin;
+
+    transform: translateX(-50%);
+    background: rgba(255, 80, 190, .22);
+    filter: blur(5vmin);
+    z-index: -1;
 }
 
-/* Green tulip stems */
+/* ==========================================
+   GREEN TULIP STEMS
+========================================== */
+
 .flower__line {
-    width: 1.3vmin;
+    width: 1.5vmin !important;
 
     background-image: linear-gradient(
         to right,
-        #075c21,
-        #22b84a,
-        #79e58b
-    );
+        #075b22,
+        #20a747 45%,
+        #65d878
+    ) !important;
 
-    box-shadow: 0 0 1vmin rgba(30,180,70,0.3);
+    box-shadow:
+        inset 0 0 2px rgba(0,0,0,.4),
+        0 0 1vmin rgba(20,180,60,.2);
 }
 
-/* Green leaves attached to stems */
+/* Natural green tulip leaves */
 .flower__line__leaf {
     background-image: linear-gradient(
         to top,
-        #075c21,
-        #159b38,
-        #63d875
-    );
+        #075b22,
+        #159c3a,
+        #62df7d
+    ) !important;
 
-    border-radius: 0 100% 0 100%;
+    border-top-right-radius: 100% !important;
+    border-bottom-left-radius: 100% !important;
 }
 
-/* Make tulip leaves longer and pointed */
-.flower__line__leaf--1,
-.flower__line__leaf--2,
-.flower__line__leaf--3,
-.flower__line__leaf--4,
-.flower__line__leaf--5,
-.flower__line__leaf--6 {
-    --w: 7vmin;
-    --h: 16vmin;
-}
-
-/* Slightly vary tulip colors */
+/* Give each flower a slightly different shade */
 .flower--1 .flower__leaf {
-    filter: hue-rotate(0deg);
+    filter: hue-rotate(-5deg);
 }
 
 .flower--2 .flower__leaf {
-    filter: hue-rotate(-12deg) saturate(1.1);
+    filter: hue-rotate(5deg) saturate(1.1);
 }
 
 .flower--3 .flower__leaf {
-    filter: hue-rotate(12deg) saturate(1.1);
+    filter: hue-rotate(-12deg);
 }
 
-/* Natural tulip swaying */
-.flower--1,
-.flower--2,
-.flower--3 {
-    transform-origin: bottom center;
+/* Preserve the original flower movement */
+.flower__leafs {
+    animation-fill-mode: backwards;
 }
 
-/* Keep the night atmosphere */
-.night {
-    filter: blur(0.1vmin);
-}
-
-/* Mobile responsiveness */
+/* Mobile sizing */
 @media screen and (max-width: 600px) {
-    .flowers {
-        transform: scale(0.85);
-    }
-
-    .flower__leaf {
-        width: 10vmin;
-        height: 13vmin;
+    .flower__leafs {
+        transform: scale(1);
     }
 
     .flower__leaf--2 {
-        height: 14vmin;
+        height: 13vmin !important;
     }
 }
