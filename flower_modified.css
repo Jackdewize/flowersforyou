@@ -231,3 +231,75 @@
         height: 13vmin !important;
     }
 }
+/* =====================================
+   BIRTHDAY GREETING
+===================================== */
+
+.birthday-message {
+    position: absolute;
+    top: 7%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 95%;
+    text-align: center;
+
+    z-index: 100;
+    opacity: 0;
+
+    pointer-events: none;
+}
+
+.birthday-message.show {
+    opacity: 1;
+}
+
+#birthdayText {
+    font-family: Georgia, serif;
+    font-size: clamp(20px, 5vw, 42px);
+    font-weight: bold;
+
+    color: #ff9bd8;
+
+    text-shadow:
+        0 0 5px #ff69c9,
+        0 0 10px #ff69c9,
+        0 0 20px #ff1493,
+        0 0 35px #ff1493;
+
+    line-height: 1.4;
+    letter-spacing: 1px;
+
+    overflow-wrap: break-word;
+}
+
+/* Blinking cursor */
+#birthdayText::after {
+    content: "|";
+    color: #ffc1e8;
+
+    animation: birthdayCursor 0.7s infinite;
+}
+
+@keyframes birthdayCursor {
+    0%, 50% {
+        opacity: 1;
+    }
+
+    51%, 100% {
+        opacity: 0;
+    }
+}
+
+/* Mobile adjustment */
+@media screen and (max-width: 600px) {
+    .birthday-message {
+        top: 8%;
+        width: 92%;
+    }
+
+    #birthdayText {
+        font-size: 25px;
+        letter-spacing: 0.5px;
+    }
+}
